@@ -1,0 +1,14 @@
+==Prerequisites==
+* Lazarus IDE v2.0.10 [https://www.lazarus-ide.org/]
+* Pascal-SDL-2-Headers
+* EDID utilities [https://github.com/skalogryz/edid]
+==Compilation==
+* Check out or download Working Memory Analyzer code, to any directory (assuming the directory is named "wma")
+* Get SDL2 headers and put the source code to the directory named "sdl2" next to the directory "wma")
+* Get EDID utilities and put the source code the the directory named "edid" next to the directory "wma")
+ .\project
+    .\wma
+    .\sdl2
+    .\edid
+* in Lazarus IDE open scms_project_1.lpi (at wma directory), and hit compile or build.
+* if you've SDL2 or utilities placed somewhere else, please adjust '''Project Options/Paths/Other unit files (-Fu)''' accordingly
