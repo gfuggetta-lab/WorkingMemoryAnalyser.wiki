@@ -2,6 +2,11 @@
 * Lazarus IDE v2.0.10 [https://www.lazarus-ide.org/]
 * Pascal-SDL-2-Headers [https://github.com/ev1313/Pascal-SDL-2-Headers]
 * EDID utilities [https://github.com/skalogryz/edid]
+* macOS
+:* SDL2 Frameworks: 
+::* SDL2 (v2.0.10, version 2.0.12 - has an issue)
+::* SDL2_mixer
+::* SDL2_ttf
 ==Compilation==
 * Check out or download Working Memory Analyzer code, to any directory (assuming the directory is named "wma")
 * Get SDL2 headers and put the source code to the directory named "SDL2" next to the directory "wma")
