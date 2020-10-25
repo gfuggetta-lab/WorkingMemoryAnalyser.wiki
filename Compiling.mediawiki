@@ -4,7 +4,7 @@
 * EDID utilities [https://github.com/skalogryz/edid]
 * macOS
 :* SDL2 Frameworks: 
-::* SDL2 (v2.0.10, version 2.0.12 - has an issue)
+::* SDL2 ([http://libsdl.org/release/SDL2-2.0.10.dmg v2.0.10], version 2.0.12 - has an issue)
 ::* SDL2_mixer
 ::* SDL2_ttf
 ==Compilation==
