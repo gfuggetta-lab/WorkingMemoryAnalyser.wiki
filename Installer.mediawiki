@@ -1,0 +1,4 @@
+==Windows==
+The installer is build using [https://jrsoftware.org/isinfo.php InnoSetup] utility. Steps to follow:
+* compile the scms_project_1 
+* install\win32\setup.iss script
