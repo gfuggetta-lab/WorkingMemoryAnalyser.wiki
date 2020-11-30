@@ -2,6 +2,7 @@
 * Lazarus IDE v2.0.10 [https://www.lazarus-ide.org/]
 * Pascal-SDL-2-Headers [https://github.com/ev1313/Pascal-SDL-2-Headers]
 * EDID utilities [https://github.com/skalogryz/edid]
+* RichMemo component [https://wiki.freepascal.org/RichMemo] (r7910 or later)
 * macOS
 :* SDL2 Frameworks: 
 ::* SDL2 ([http://libsdl.org/release/SDL2-2.0.10.dmg v2.0.10], version 2.0.12 - has an issue)
