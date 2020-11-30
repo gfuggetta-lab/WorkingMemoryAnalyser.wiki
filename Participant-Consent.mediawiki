@@ -1,0 +1,9 @@
+The consent document is presented to the user on the initial start. The user must accept the consent in order to proceed.
+
+The content of the consent text is loaded from the external file named "participant_consent.rtf". (the name of the file is hardcoded, while the location varies depending on the system). The file is obviously RTF (rich text format file)
+
+The content of the file can be changed without any updates to the executable.
+
+If the file is missing or cannot be read, the consent form will NOT be shown to the user and they will be taken straight to the "participant ID form"
+
+It's expected that the file is delivered by the installer.
