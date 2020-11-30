@@ -2,3 +2,6 @@
 The installer is build using [https://jrsoftware.org/isinfo.php InnoSetup] utility. Steps to follow:
 * compile the scms_project_1 
 * install\win32\setup.iss script
+===Notes===
+* The application doesn't need any special access level. Administrative privileges should not be required. Thus the application doesn't install itself into "Program Files" directory. Instead it installs itself into %USERAPP%\AppData directory.
+* The Experiments are being installed to %USERDOCUMENTS% folder, for the ease of access and modification.
