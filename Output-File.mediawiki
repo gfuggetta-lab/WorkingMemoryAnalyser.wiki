@@ -1,0 +1,4 @@
+As a result of the study an output file is produced.
+
+==Maintenance==
+* any new column should be added to the end of the file 
