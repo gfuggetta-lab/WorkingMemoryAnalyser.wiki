@@ -4,7 +4,7 @@
 * EDID utilities [https://github.com/skalogryz/edid]
 * RichMemo component [https://wiki.freepascal.org/RichMemo] (r7910 or later)
 * macOS
-:* SDL2 Frameworks: (see SDL binary builds [https://www.libsdl.org/projects/SDL_image/release/ here]
+:* SDL2 Frameworks: (see SDL binary builds [https://www.libsdl.org/projects/SDL_image/release/ here])
 ::* SDL2 ([http://libsdl.org/release/SDL2-2.0.10.dmg v2.0.10], version 2.0.12 - has an issue)
 ::* SDL2_mixer
 ::* SDL2_ttf
