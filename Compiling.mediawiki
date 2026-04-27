@@ -10,6 +10,6 @@
 ==Compilation==
 * Check out or download Working Memory Analyzer code, to any directory (assuming the directory is named "wma")
 * in Lazarus IDE open scms_project_1.lpi (at wma directory)
-::* make sure i386 (aka 32-bit) is selected when compiling for Windows
+::* make sure i386 (aka 32-bit) is selected when compiling for Windows (the DLLs used are 32-bit)
 ::* hit compile or build.
 * if you've SDL2 or utilities placed somewhere else, please adjust '''Project Options/Paths/Other unit files (-Fu)''' accordingly
