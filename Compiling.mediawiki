@@ -1,7 +1,5 @@
 ==Prerequisites==
-* Lazarus IDE v2.0.10 [https://www.lazarus-ide.org/]
-* Pascal-SDL-2-Headers [https://github.com/ev1313/Pascal-SDL-2-Headers]
-* EDID utilities [https://github.com/skalogryz/edid]
+* Lazarus IDE [https://www.lazarus-ide.org/] (the latest version should suffice)
 * RichMemo component [https://wiki.freepascal.org/RichMemo] (r7910 or later)
 * macOS
 :* SDL2 Frameworks:
@@ -11,11 +9,7 @@
 ::* SDL_Image-2.0.2  (see SDL binary builds [https://www.libsdl.org/projects/SDL_image/release/ here])
 ==Compilation==
 * Check out or download Working Memory Analyzer code, to any directory (assuming the directory is named "wma")
-* Get SDL2 headers and put the source code to the directory named "SDL2" next to the directory "wma")
-* Get EDID utilities and put the source code the the directory named "edid" next to the directory "wma")
- .\project
-    .\wma
-    .\SDL2
-    .\edid
-* in Lazarus IDE open scms_project_1.lpi (at wma directory), and hit compile or build.
+* in Lazarus IDE open scms_project_1.lpi (at wma directory)
+::* make sure i386 (aka 32-bit) is selected when compiling for Windows
+::* hit compile or build.
 * if you've SDL2 or utilities placed somewhere else, please adjust '''Project Options/Paths/Other unit files (-Fu)''' accordingly
